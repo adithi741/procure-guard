@@ -6,10 +6,7 @@
 
 An audit-ready AI RFQ reconciliation copilot that sanitizes vendor text, normalizes multi-currency & freight math in Python, enforces `R1`–`R4` policy guardrails, and logs every human-in-the-loop decision to SQLite.
 
-[![Evals](https://img.shields.io/badge/evals-8%2F8%20passing-10b981?style=flat-square)](#automated-eval-suite)
-[![p95 Latency](https://img.shields.io/badge/p95%20latency-~2.4ms-8b5cf6?style=flat-square)](#automated-eval-suite)
-[![Architecture](https://img.shields.io/badge/core-3%20Python%20files-38bdf8?style=flat-square)](#project-structure)
-[![Audit Trail](https://img.shields.io/badge/persistence-SQLite-f59e0b?style=flat-square)](#human-in-the-loop--audit-trail)
+[![Evals](https://img.shields.io/badge/evals-8%2F8%20passing-10b981?style=flat-square)](#automated-eval-suite) [![p95 Latency](https://img.shields.io/badge/p95%20latency-~2.4ms-8b5cf6?style=flat-square)](#automated-eval-suite) [![Core](https://img.shields.io/badge/core-3%20Python%20files-38bdf8?style=flat-square)](#repo-layout) [![Persistence](https://img.shields.io/badge/persistence-SQLite-f59e0b?style=flat-square)](#hitl--failure-modes)
 
 </div>
 
